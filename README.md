@@ -1,5 +1,7 @@
 # 3-Tier Memory Engine
 
+> **Part of [concord-agent-platform](https://github.com/Gaikarak/concord-agent-platform)**: this component is composed with eight others into one durable, approval-gated agent platform ([live demo](https://concord-agent-platform.onrender.com)).
+
 Scratchpad → compressed episodic summaries → semantic vector recall, with automated TTL + decay eviction. Thesis: more context is more cost and more confusion, not more intelligence.
 
 ## Architecture
