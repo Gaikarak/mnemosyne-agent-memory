@@ -1,5 +1,7 @@
 # 3-Tier Memory Engine
 
+[![CI](https://github.com/Gaikarak/mnemosyne-agent-memory/actions/workflows/ci.yml/badge.svg)](https://github.com/Gaikarak/mnemosyne-agent-memory/actions/workflows/ci.yml)
+
 > **Part of [concord-agent-platform](https://github.com/Gaikarak/concord-agent-platform)**: this component is composed with eight others into one durable, approval-gated agent platform ([live demo](https://concord-agent-platform.onrender.com)).
 
 Scratchpad → compressed episodic summaries → semantic vector recall, with automated TTL + decay eviction. Thesis: more context is more cost and more confusion, not more intelligence.
@@ -41,3 +43,8 @@ flowchart TB
 ```
 pip install -r requirements.txt && python -m pytest -q -s
 ```
+
+## Evidence
+
+- CI runs on every push and pull request on Python 3.11 and 3.12 (lint, format check, tests); the full test log is attached to each run. Status: the badge at the top of this page.
+- [Recorded local run](docs/proof/test-run.txt) with the environment header: 5 passed in 0.66s.

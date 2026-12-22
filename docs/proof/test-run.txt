@@ -1,0 +1,19 @@
+# Recorded local test run
+# repo:     03-tiered-memory-engine (working tree on top of commit 399467e)
+# date:     2026-12-22T05:30Z
+# python:   3.13.2 Windows 11
+# command:  python -m pytest -v -s
+# the CI workflow re-runs this on every push (Python 3.11 and 3.12); see the badge in the README
+
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Python313\python.exe
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 5 items
+tests/test_memory.py::test_scratchpad_is_bounded_and_overflow_becomes_episodes PASSED
+tests/test_memory.py::test_semantic_recall_finds_planted_fact_among_distractors PASSED
+tests/test_memory.py::test_ttl_and_decay_forget_unimportant_but_keep_important_and_recalled PASSED
+tests/test_memory.py::test_context_cost_vs_naive_full_history naive=6890 tokens, tiered=198 tokens, reduction=97.1%
+PASSED
+tests/test_memory.py::test_persistence_roundtrip PASSED
+============================== 5 passed in 0.66s ==============================
